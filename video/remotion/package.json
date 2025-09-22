@@ -1,0 +1,22 @@
+{
+  "name": "codex-switcher-video",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "render:widescreen": "remotion render src/Root.tsx WidescreenJarvis /Users/tarive/video/out/codex_switcher_16x9.mp4 --codec h264",
+    "render:vertical": "remotion render src/Root.tsx VerticalJarvis /Users/tarive/video/out/codex_switcher_9x16.mp4 --codec h264",
+    "render:all": "npm run render:widescreen && npm run render:vertical"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.142"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.4"
+  }
+}
+
