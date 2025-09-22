@@ -1,10 +1,9 @@
-# Codex Account Switcher (API keys + OAuth) + Video Demo
+# Codex Account Switcher (API keys + OAuth)
 
 A simple, cross‑platform CLI to manage multiple Codex/OpenAI “accounts” and run the Codex CLI under a selected profile. Supports:
 
 - API‑key profiles (OpenAI/OpenRouter/Azure/custom base URL)
 - OAuth login profiles by snapshotting/restoring `~/.codex` (no screen capture needed)
-- An animated tutorial video (Remotion) in 16:9 and 9:16
 
 ## Features
 
@@ -12,20 +11,18 @@ A simple, cross‑platform CLI to manage multiple Codex/OpenAI “accounts” an
 - Switch active profile (`use`, `env`, `exec`, `codex`)
 - Snapshot/restore Codex OAuth sessions (`oauth-add`, `oauth-use`, `oauth-codex`)
 - Optional router flow: point Codex at a local OpenAI‑compatible router
-- Remotion project to render a polished, screen‑recording‑free walkthrough
 
 ## Requirements
 
 - bash 4.4+
 - jq
 - Codex CLI installed/in PATH (or use `npx codex@latest`)
-- Node 18+ for rendering the videos (Remotion)
 
 ## Install
 
 ```bash
 # Clone this repo
-git clone https://github.com/<your-user>/codex_switcher
+git clone https://github.com/Tar-ive/codex_switcher
 cd codex_switcher
 
 # Make the CLI available
@@ -97,26 +94,6 @@ codexswitch add
 # One-off run through that router
 codexswitch exec router -- codex chat --model gpt-4o-mini
 ```
-
-## Video — Render Animated Tutorial
-
-A Remotion project is included to render a 16:9 and a 9:16 video that visually demonstrates:
-- API‑key profiles, OAuth login flow (simulated), switching, and publishing with `gh`.
-
-```bash
-cd video/remotion
-npm install
-
-# Optional: pass your repo URL to the video
-export CODEX_SWITCHER_REPO_URL="https://github.com/<your-user>/codex_switcher"
-
-# Render 16:9 and 9:16 to /Users/tarive/video/out
-npm run render:all
-```
-
-Outputs
-- `/Users/tarive/video/out/codex_switcher_16x9.mp4`
-- `/Users/tarive/video/out/codex_switcher_9x16.mp4`
 
 ## Troubleshooting
 
